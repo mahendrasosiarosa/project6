@@ -1,0 +1,12 @@
+{
+  "name": "rmd-monitoring-system",
+  "version": "1.0.0",
+  "description": "RMD Monitoring System - Sales and Inventory Management",
+  "scripts": {
+    "build": "echo 'No build process' && exit 0",
+    "dev": "echo 'No dev server'"
+  },
+  "keywords": ["monitoring", "sales", "inventory", "management"],
+  "author": "Sosiarosa",
+  "license": "MIT"
+}
